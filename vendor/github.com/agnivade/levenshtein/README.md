@@ -3,7 +3,7 @@ levenshtein ![Build Status](https://github.com/agnivade/levenshtein/actions/work
 
 [Go](http://golang.org) package to calculate the [Levenshtein Distance](http://en.wikipedia.org/wiki/Levenshtein_distance)
 
-The library is fully capable of working with non-ascii strings. But the strings are not normalized. That is left as a user-dependant use case. Please normalize the strings before passing it to the library if you have such a requirement.
+The library is fully capable of working with non-ascii strings. But the strings are not normalized. That is left as a user-dependent use case. Please normalize the strings before passing it to the library if you have such a requirement.
 - https://blog.golang.org/normalization
 
 #### Limitation
